@@ -1,0 +1,10 @@
+{
+  "newOne": { "title": "New kit on Kits Archive", "body": "{title}" },
+  "newMany": { "title": "{n} new kits just landed", "body": "{first} and {more} more. Tap to see them." },
+  "daily": [
+    { "title": "Fresh kit for your squad", "body": "Browse the archive and find a new look for your team tonight." },
+    { "title": "Kit of the day", "body": "Check out {pick} in the Kits Archive." },
+    { "title": "Time to upgrade your team", "body": "Hundreds of DLS and FTS kits at 512x512, ready to copy." },
+    { "title": "Missing a kit?", "body": "Browse your favorite league or request a kit from the app." }
+  ]
+}
