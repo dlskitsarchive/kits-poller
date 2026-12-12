@@ -179,26 +179,26 @@
   },
   "n390": {
    "day": "2026-12-12",
-   "count": 0,
-   "newSentT": 1796998991122,
+   "count": 1,
+   "newSentT": 1797085861067,
    "dailyDay": "2026-12-11"
   },
   "n375": {
    "day": "2026-12-12",
-   "count": 0,
-   "newSentT": 1796998991122,
+   "count": 1,
+   "newSentT": 1797085861067,
    "dailyDay": "2026-12-11"
   },
   "n360": {
    "day": "2026-12-12",
-   "count": 0,
-   "newSentT": 1796998991122,
+   "count": 1,
+   "newSentT": 1797085861067,
    "dailyDay": "2026-12-11"
   },
   "n345": {
    "day": "2026-12-12",
-   "count": 0,
-   "newSentT": 1796998991122,
+   "count": 1,
+   "newSentT": 1797085861067,
    "dailyDay": "2026-12-11"
   },
   "n330": {
@@ -431,27 +431,27 @@
   },
   "p240": {
    "day": "2026-12-12",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797085861067,
-   "dailyDay": "2026-12-11"
+   "dailyDay": "2026-12-12"
   },
   "p255": {
    "day": "2026-12-12",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797085861067,
-   "dailyDay": "2026-12-11"
+   "dailyDay": "2026-12-12"
   },
   "p270": {
    "day": "2026-12-12",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797085861067,
-   "dailyDay": "2026-12-11"
+   "dailyDay": "2026-12-12"
   },
   "p285": {
    "day": "2026-12-12",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797085861067,
-   "dailyDay": "2026-12-11"
+   "dailyDay": "2026-12-12"
   },
   "p300": {
    "day": "2026-12-12",
@@ -538,26 +538,26 @@
    "dailyDay": "2026-12-12"
   },
   "p510": {
-   "day": "2026-12-12",
-   "count": 2,
+   "day": "2026-12-13",
+   "count": 0,
    "newSentT": 1796998991122,
    "dailyDay": "2026-12-12"
   },
   "p525": {
-   "day": "2026-12-12",
-   "count": 2,
+   "day": "2026-12-13",
+   "count": 0,
    "newSentT": 1796998991122,
    "dailyDay": "2026-12-12"
   },
   "p540": {
-   "day": "2026-12-12",
-   "count": 2,
+   "day": "2026-12-13",
+   "count": 0,
    "newSentT": 1796998991122,
    "dailyDay": "2026-12-12"
   },
   "p555": {
-   "day": "2026-12-12",
-   "count": 2,
+   "day": "2026-12-13",
+   "count": 0,
    "newSentT": 1796998991122,
    "dailyDay": "2026-12-12"
   },
@@ -677,11 +677,6 @@
   }
  },
  "pending": [
-  {
-   "id": "tag:blogger.com,1999:blog-5265596122058866547.post-1681205126568082381",
-   "title": "New York City FC Kits 2027-2028 for DLS 27 | Adidas 512x512 URLs & Logo",
-   "t": 1796915106278
-  },
   {
    "id": "tag:blogger.com,1999:blog-5265596122058866547.post-1600147262781882891",
    "title": "Ivory Coast Kits 2027 for DLS 27 | Puma 512x512 URLs & Logo",
