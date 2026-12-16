@@ -191,26 +191,26 @@
   },
   "n375": {
    "day": "2026-12-16",
-   "count": 0,
-   "newSentT": 1797347725849,
+   "count": 1,
+   "newSentT": 1797431339967,
    "dailyDay": "2026-12-15"
   },
   "n360": {
    "day": "2026-12-16",
-   "count": 0,
-   "newSentT": 1797347725849,
+   "count": 1,
+   "newSentT": 1797431339967,
    "dailyDay": "2026-12-15"
   },
   "n345": {
    "day": "2026-12-16",
-   "count": 0,
-   "newSentT": 1797347725849,
+   "count": 1,
+   "newSentT": 1797431339967,
    "dailyDay": "2026-12-15"
   },
   "n330": {
    "day": "2026-12-16",
-   "count": 0,
-   "newSentT": 1797347725849,
+   "count": 1,
+   "newSentT": 1797431339967,
    "dailyDay": "2026-12-15"
   },
   "n315": {
@@ -443,27 +443,27 @@
   },
   "p255": {
    "day": "2026-12-16",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797431339967,
-   "dailyDay": "2026-12-15"
+   "dailyDay": "2026-12-16"
   },
   "p270": {
    "day": "2026-12-16",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797431339967,
-   "dailyDay": "2026-12-15"
+   "dailyDay": "2026-12-16"
   },
   "p285": {
    "day": "2026-12-16",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797431339967,
-   "dailyDay": "2026-12-15"
+   "dailyDay": "2026-12-16"
   },
   "p300": {
    "day": "2026-12-16",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797431339967,
-   "dailyDay": "2026-12-15"
+   "dailyDay": "2026-12-16"
   },
   "p315": {
    "day": "2026-12-16",
@@ -550,26 +550,26 @@
    "dailyDay": "2026-12-16"
   },
   "p525": {
-   "day": "2026-12-16",
-   "count": 2,
+   "day": "2026-12-17",
+   "count": 0,
    "newSentT": 1797347725849,
    "dailyDay": "2026-12-16"
   },
   "p540": {
-   "day": "2026-12-16",
-   "count": 2,
+   "day": "2026-12-17",
+   "count": 0,
    "newSentT": 1797347725849,
    "dailyDay": "2026-12-16"
   },
   "p555": {
-   "day": "2026-12-16",
-   "count": 2,
+   "day": "2026-12-17",
+   "count": 0,
    "newSentT": 1797347725849,
    "dailyDay": "2026-12-16"
   },
   "p570": {
-   "day": "2026-12-16",
-   "count": 2,
+   "day": "2026-12-17",
+   "count": 0,
    "newSentT": 1797347725849,
    "dailyDay": "2026-12-16"
   },
@@ -683,11 +683,6 @@
   }
  },
  "pending": [
-  {
-   "id": "tag:blogger.com,1999:blog-5265596122058866547.post-3775236028201759882",
-   "title": "FC Cincinnati 2027-2028 DLS 27: The Orange Diamond Pattern",
-   "t": 1797260314903
-  },
   {
    "id": "tag:blogger.com,1999:blog-5265596122058866547.post-7146359258291133526",
    "title": "Senegal 2027-2028 DLS 27 Kits Inspired by Dakar's Car Rapide",
