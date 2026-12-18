@@ -200,20 +200,20 @@
   },
   "n360": {
    "day": "2026-12-18",
-   "count": 0,
-   "newSentT": 1797517951594,
+   "count": 1,
+   "newSentT": 1797603879568,
    "dailyDay": "2026-12-17"
   },
   "n345": {
    "day": "2026-12-18",
-   "count": 0,
-   "newSentT": 1797517951594,
+   "count": 1,
+   "newSentT": 1797603879568,
    "dailyDay": "2026-12-17"
   },
   "n330": {
    "day": "2026-12-18",
-   "count": 0,
-   "newSentT": 1797517951594,
+   "count": 1,
+   "newSentT": 1797603879568,
    "dailyDay": "2026-12-17"
   },
   "n315": {
@@ -452,21 +452,21 @@
   },
   "p270": {
    "day": "2026-12-18",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797603879568,
-   "dailyDay": "2026-12-17"
+   "dailyDay": "2026-12-18"
   },
   "p285": {
    "day": "2026-12-18",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797603879568,
-   "dailyDay": "2026-12-17"
+   "dailyDay": "2026-12-18"
   },
   "p300": {
    "day": "2026-12-18",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797603879568,
-   "dailyDay": "2026-12-17"
+   "dailyDay": "2026-12-18"
   },
   "p315": {
    "day": "2026-12-18",
@@ -559,20 +559,20 @@
    "dailyDay": "2026-12-18"
   },
   "p540": {
-   "day": "2026-12-18",
-   "count": 2,
+   "day": "2026-12-19",
+   "count": 0,
    "newSentT": 1797517951594,
    "dailyDay": "2026-12-18"
   },
   "p555": {
-   "day": "2026-12-18",
-   "count": 2,
+   "day": "2026-12-19",
+   "count": 0,
    "newSentT": 1797517951594,
    "dailyDay": "2026-12-18"
   },
   "p570": {
-   "day": "2026-12-18",
-   "count": 2,
+   "day": "2026-12-19",
+   "count": 0,
    "newSentT": 1797517951594,
    "dailyDay": "2026-12-18"
   },
@@ -686,11 +686,6 @@
   }
  },
  "pending": [
-  {
-   "id": "tag:blogger.com,1999:blog-5265596122058866547.post-8928091441747116246",
-   "title": "Charlotte FC 2027-2028 DLS 27 Kit Links: A White and Sky-Blue Look",
-   "t": 1797431339967
-  },
   {
    "id": "tag:blogger.com,1999:blog-5265596122058866547.post-8112798514737112540",
    "title": "South Africa 2027-2028 DLS 2027 Kit: Yellow with a Nod to 2010",
