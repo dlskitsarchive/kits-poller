@@ -206,20 +206,20 @@
   },
   "n360": {
    "day": "2026-12-22",
-   "count": 0,
-   "newSentT": 1797864195360,
+   "count": 1,
+   "newSentT": 1797949188150,
    "dailyDay": "2026-12-21"
   },
   "n345": {
    "day": "2026-12-22",
-   "count": 0,
-   "newSentT": 1797864195360,
+   "count": 1,
+   "newSentT": 1797949188150,
    "dailyDay": "2026-12-21"
   },
   "n330": {
    "day": "2026-12-22",
-   "count": 0,
-   "newSentT": 1797864195360,
+   "count": 1,
+   "newSentT": 1797949188150,
    "dailyDay": "2026-12-21"
   },
   "n315": {
@@ -458,21 +458,21 @@
   },
   "p270": {
    "day": "2026-12-22",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797949188150,
-   "dailyDay": "2026-12-21"
+   "dailyDay": "2026-12-22"
   },
   "p285": {
    "day": "2026-12-22",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797949188150,
-   "dailyDay": "2026-12-21"
+   "dailyDay": "2026-12-22"
   },
   "p300": {
    "day": "2026-12-22",
-   "count": 1,
+   "count": 2,
    "newSentT": 1797949188150,
-   "dailyDay": "2026-12-21"
+   "dailyDay": "2026-12-22"
   },
   "p315": {
    "day": "2026-12-22",
@@ -565,20 +565,20 @@
    "dailyDay": "2026-12-22"
   },
   "p540": {
-   "day": "2026-12-22",
-   "count": 2,
+   "day": "2026-12-23",
+   "count": 0,
    "newSentT": 1797864195360,
    "dailyDay": "2026-12-22"
   },
   "p555": {
-   "day": "2026-12-22",
-   "count": 2,
+   "day": "2026-12-23",
+   "count": 0,
    "newSentT": 1797864195360,
    "dailyDay": "2026-12-22"
   },
   "p570": {
-   "day": "2026-12-22",
-   "count": 2,
+   "day": "2026-12-23",
+   "count": 0,
    "newSentT": 1797864195360,
    "dailyDay": "2026-12-22"
   },
@@ -692,11 +692,6 @@
   }
  },
  "pending": [
-  {
-   "id": "tag:blogger.com,1999:blog-5265596122058866547.post-3154364968046171505",
-   "title": "Vancouver Whitecaps 2027-2028 DLS 27 Pack: Navy Kit, Bright Keeper Kits",
-   "t": 1797776494064
-  },
   {
    "id": "tag:blogger.com,1999:blog-5265596122058866547.post-5003885307582603496",
    "title": "Al-Zawraa SC 2027-2028 White and Green Pinstripe Kits for DLS 2027",
