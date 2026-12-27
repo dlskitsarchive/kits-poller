@@ -226,14 +226,14 @@
   },
   "n330": {
    "day": "2026-12-27",
-   "count": 0,
-   "newSentT": 1798293631975,
+   "count": 1,
+   "newSentT": 1798380273741,
    "dailyDay": "2026-12-26"
   },
   "n315": {
    "day": "2026-12-27",
-   "count": 0,
-   "newSentT": 1798293631975,
+   "count": 1,
+   "newSentT": 1798380273741,
    "dailyDay": "2026-12-26"
   },
   "n300": {
@@ -478,15 +478,15 @@
   },
   "p300": {
    "day": "2026-12-27",
-   "count": 2,
+   "count": 3,
    "newSentT": 1798380273741,
-   "dailyDay": "2026-12-26"
+   "dailyDay": "2026-12-27"
   },
   "p315": {
    "day": "2026-12-27",
-   "count": 2,
+   "count": 3,
    "newSentT": 1798380273741,
-   "dailyDay": "2026-12-26"
+   "dailyDay": "2026-12-27"
   },
   "p330": {
    "day": "2026-12-27",
@@ -585,14 +585,14 @@
    "dailyDay": "2026-12-27"
   },
   "p570": {
-   "day": "2026-12-27",
-   "count": 3,
+   "day": "2026-12-28",
+   "count": 0,
    "newSentT": 1798349575784,
    "dailyDay": "2026-12-27"
   },
   "p585": {
-   "day": "2026-12-27",
-   "count": 3,
+   "day": "2026-12-28",
+   "count": 0,
    "newSentT": 1798349575784,
    "dailyDay": "2026-12-27"
   },
@@ -700,11 +700,6 @@
   }
  },
  "pending": [
-  {
-   "id": "tag:blogger.com,1999:blog-5265596122058866547.post-8427135156774518160",
-   "title": "Red Bull New York 2027-2028 Dream League Soccer 2027 Kit with Red Lightning",
-   "t": 1798208823213
-  },
   {
    "id": "tag:blogger.com,1999:blog-5265596122058866547.post-3358529016781231246",
    "title": "FC Dallas 2027-2028 Red Kit with a Navy Chest Panel in Dream League Soccer 2027",
