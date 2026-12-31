@@ -220,20 +220,20 @@
   },
   "n360": {
    "day": "2026-12-31",
-   "count": 0,
-   "newSentT": 1798641492075,
+   "count": 1,
+   "newSentT": 1798726876227,
    "dailyDay": "2026-12-30"
   },
   "n345": {
    "day": "2026-12-31",
-   "count": 0,
-   "newSentT": 1798641492075,
+   "count": 1,
+   "newSentT": 1798726876227,
    "dailyDay": "2026-12-30"
   },
   "n330": {
    "day": "2026-12-31",
-   "count": 0,
-   "newSentT": 1798641492075,
+   "count": 1,
+   "newSentT": 1798726876227,
    "dailyDay": "2026-12-30"
   },
   "n315": {
@@ -472,21 +472,21 @@
   },
   "p270": {
    "day": "2026-12-31",
-   "count": 2,
+   "count": 3,
    "newSentT": 1798726876227,
-   "dailyDay": "2026-12-30"
+   "dailyDay": "2026-12-31"
   },
   "p285": {
    "day": "2026-12-31",
-   "count": 2,
+   "count": 3,
    "newSentT": 1798726876227,
-   "dailyDay": "2026-12-30"
+   "dailyDay": "2026-12-31"
   },
   "p300": {
    "day": "2026-12-31",
-   "count": 2,
+   "count": 3,
    "newSentT": 1798726876227,
-   "dailyDay": "2026-12-30"
+   "dailyDay": "2026-12-31"
   },
   "p315": {
    "day": "2026-12-31",
@@ -579,20 +579,20 @@
    "dailyDay": "2026-12-31"
   },
   "p540": {
-   "day": "2026-12-31",
-   "count": 3,
+   "day": "2027-01-01",
+   "count": 0,
    "newSentT": 1798694583714,
    "dailyDay": "2026-12-31"
   },
   "p555": {
-   "day": "2026-12-31",
-   "count": 3,
+   "day": "2027-01-01",
+   "count": 0,
    "newSentT": 1798694583714,
    "dailyDay": "2026-12-31"
   },
   "p570": {
-   "day": "2026-12-31",
-   "count": 3,
+   "day": "2027-01-01",
+   "count": 0,
    "newSentT": 1798694583714,
    "dailyDay": "2026-12-31"
   },
@@ -706,11 +706,6 @@
   }
  },
  "pending": [
-  {
-   "id": "tag:blogger.com,1999:blog-5265596122058866547.post-3937006732837654543",
-   "title": "Real Salt Lake 2027-2028 Dream League Soccer 27 Kits: Red Sleeves and Gold Stripes",
-   "t": 1798554596288
-  },
   {
    "id": "tag:blogger.com,1999:blog-5265596122058866547.post-7378102518800571816",
    "title": "Colorado Rapids 2027-2028 DLS 2027 Kits | Burgundy Stripes, Sky-Blue Trim",
