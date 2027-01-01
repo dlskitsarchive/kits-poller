@@ -221,20 +221,20 @@
   },
   "n360": {
    "day": "2027-01-01",
-   "count": 0,
-   "newSentT": 1798726876227,
+   "count": 1,
+   "newSentT": 1798813077231,
    "dailyDay": "2026-12-31"
   },
   "n345": {
    "day": "2027-01-01",
-   "count": 0,
-   "newSentT": 1798726876227,
+   "count": 1,
+   "newSentT": 1798813077231,
    "dailyDay": "2026-12-31"
   },
   "n330": {
    "day": "2027-01-01",
-   "count": 0,
-   "newSentT": 1798726876227,
+   "count": 1,
+   "newSentT": 1798813077231,
    "dailyDay": "2026-12-31"
   },
   "n315": {
@@ -473,21 +473,21 @@
   },
   "p270": {
    "day": "2027-01-01",
-   "count": 1,
+   "count": 2,
    "newSentT": 1798813077231,
-   "dailyDay": "2026-12-31"
+   "dailyDay": "2027-01-01"
   },
   "p285": {
    "day": "2027-01-01",
-   "count": 1,
+   "count": 2,
    "newSentT": 1798813077231,
-   "dailyDay": "2026-12-31"
+   "dailyDay": "2027-01-01"
   },
   "p300": {
    "day": "2027-01-01",
-   "count": 1,
+   "count": 2,
    "newSentT": 1798813077231,
-   "dailyDay": "2026-12-31"
+   "dailyDay": "2027-01-01"
   },
   "p315": {
    "day": "2027-01-01",
@@ -580,20 +580,20 @@
    "dailyDay": "2027-01-01"
   },
   "p540": {
-   "day": "2027-01-01",
-   "count": 2,
+   "day": "2027-01-02",
+   "count": 0,
    "newSentT": 1798726876227,
    "dailyDay": "2027-01-01"
   },
   "p555": {
-   "day": "2027-01-01",
-   "count": 2,
+   "day": "2027-01-02",
+   "count": 0,
    "newSentT": 1798726876227,
    "dailyDay": "2027-01-01"
   },
   "p570": {
-   "day": "2027-01-01",
-   "count": 2,
+   "day": "2027-01-02",
+   "count": 0,
    "newSentT": 1798726876227,
    "dailyDay": "2027-01-01"
   },
@@ -707,11 +707,6 @@
   }
  },
  "pending": [
-  {
-   "id": "tag:blogger.com,1999:blog-5265596122058866547.post-7378102518800571816",
-   "title": "Colorado Rapids 2027-2028 DLS 2027 Kits | Burgundy Stripes, Sky-Blue Trim",
-   "t": 1798641492075
-  },
   {
    "id": "tag:blogger.com,1999:blog-5265596122058866547.post-3344101725802725623",
    "title": "Inter Milan 2027-2028 DLS 2027 Leak: Pick a Serie A or Champions League Patch",
